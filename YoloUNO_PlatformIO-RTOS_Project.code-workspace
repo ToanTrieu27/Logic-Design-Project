@@ -1,0 +1,26 @@
+{
+	"folders": [
+		{
+			"path": "../YoloUNO_PlatformIO-RTOS_Project"
+		},
+		{
+			"name": "SmartHome",
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"array": "cpp",
+			"deque": "cpp",
+			"list": "cpp",
+			"string": "cpp",
+			"unordered_map": "cpp",
+			"vector": "cpp",
+			"string_view": "cpp",
+			"format": "cpp",
+			"initializer_list": "cpp",
+			"span": "cpp",
+			"regex": "cpp"
+		}
+	}
+}
